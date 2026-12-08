@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm an engineering student at Cornell University interested in the intersection of electrical, and mechanical engineering. I enjoy designing circuit boards, developing embedded systems, and building robotic systems. I'm currently seeking summer 2027 internship opportunities where I can contribute to engineering projects and learn from experienced engineers.
