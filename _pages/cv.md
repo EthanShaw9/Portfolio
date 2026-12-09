@@ -5,53 +5,77 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/EthanShaw_Resume_Mechanical_Engineering.pdf" | relative_url }}) in PDF format.
 
 
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am studying Mechanical Engineering at Cornell University with interests in mechanical design, robotics, electronics, and embedded systems. I am looking for internship opportunities where I can apply my engineering knowledge and learn from experienced engineers. 
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
-
+David A. Duffield College of Engineering
+Bachelor of Science in Mechanical Engineering
+Expected Graduation: May 2029
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+-**Software**: SolidWorks, Altium Designer
+
+-**Programming**: Python, embedded firmware development
+
+-**Electronics**: PCB design, CAN bus communication, PWM control, MOSFET circuits, and LTDC display interfaces
+
+-**Fabrication**: 3D printing, CNC machining, surface mount soldering, and PCB assembly
+
+-**Testing**: Circuit troubleshooting, oscilloscopes, digital multimeters, and system calibration
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+**Pedestrian Truss Bridge Design**
+
+- Designed a pedestrian bridge with an emphasis on structural strength, simplicity, and weight savings.
+- Calculated member forces, selected materials, and analyzed structural deflection and factors of safety.
+
+**Automotive Refrigeration System Analysis**
+
+- Compared the performance of R-134a and R-1234yf refrigerants in an automotive air conditioning system.
+- Evaluated differences in cooling efficiency, compressor requirements, and operating conditions.
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+**Montana State University | MEMS Research Laboratory**  
+*Researcher*  
+June 2024 to August 2024
 
----
+- Designed and built a custom interferometer to measure micron-scale air gaps.
+- Investigated fabrication techniques to improve gap parallelism and measurement consistency.
+- Applied photonics, calibration, and systematic error analysis to improve measurement accuracy.
+- Presented weekly findings and completed a final technical report.
+
+{% comment %}
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+
+- Certification, issuing organization, year
 
 ---
 
+{% endcomment %}
+
 ## Extracurricular Activities
-- Member of a club or project team  
+**Cornell Cup Robotics**  
+*Electrical Engineering Team Member*  
+August 2026 to Present
+
+- Designed a custom PCB to control power distribution across multiple robotic subsystems.
+- Developed and tested MOSFET switching circuits, capacitor networks, and circuit protection systems.
+- Collaborated with teammates on electronics integration and the development of an educational robotics platform.
 
 ---
 
